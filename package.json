@@ -1,0 +1,17 @@
+{
+  "name": "valorant-rpc",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest",
+    "@types/discord-rpc": "^4.0.10"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "@tqman/valorant-api-client": "^2.0.1",
+    "discord-rpc": "^4.0.1"
+  }
+}
